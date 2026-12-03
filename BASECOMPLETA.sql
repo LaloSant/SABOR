@@ -173,54 +173,38 @@
   TABLESPACE "USERS" ;
 REM INSERTING into ACCIONUSUARIO
 SET DEFINE OFF;
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (36,5,33,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (3,2,5,'CAL',3);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (13,3,5,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (33,25,4,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (38,5,36,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (44,5,2,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (45,5,39,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (55,45,6,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (58,45,5,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (65,1,2,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (6,2,5,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (8,2,2,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (11,2,4,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (15,3,6,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (43,45,4,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (52,25,6,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (56,45,1,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (64,1,36,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (70,2,33,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (35,5,38,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (46,5,6,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (47,45,40,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (48,25,5,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (49,5,1,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (50,5,5,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (54,25,6,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (57,2,40,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (59,25,38,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (68,2,6,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (69,2,40,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (71,2,33,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (72,2,38,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (62,1,4,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (66,1,5,'CAL',1);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (14,3,5,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (16,3,6,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (34,45,38,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (37,5,4,'CAL',2);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (39,5,40,'CAL',3);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (40,25,33,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (41,25,33,'FAV',null);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (42,45,33,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (51,45,36,'CAL',1);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (53,45,2,'CAL',4);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (60,1,38,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (61,1,33,'CAL',3);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (63,1,40,'CAL',5);
-Insert into ACCIONUSUARIO (ID_ACCIONUSUARIO,ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (67,1,1,'CAL',1);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,3,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,5,'CAL',3);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (3,5,'CAL',4);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,6,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,2,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,9,'CAL',4);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,2,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,5,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,2,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,4,'CAL',4);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (3,6,'CAL',4);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,3,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,3,'CAL',4);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,8,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,6,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,1,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,5,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,1,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,6,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,1,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,3,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (2,8,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,4,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,5,'CAL',1);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (3,5,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (3,6,'FAV',null);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,4,'CAL',2);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (5,0,'CAL',3);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,8,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,3,'CAL',3);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,0,'CAL',5);
+Insert into ACCIONUSUARIO (ID_USUARIO,ID_RECETA,INTERACCION,DETALLE) values (1,1,'CAL',1);
 commit;
 REM INSERTING into DETALLES
 SET DEFINE OFF;
@@ -409,4 +393,182 @@ Insert into USUARIOS (ID_ROL,NOMBRE,EMAIL,CONTRASENIA) values ('USER','Alan','al
 Insert into USUARIOS (ID_ROL,NOMBRE,EMAIL,CONTRASENIA) values ('USER','alan2','alan2@mail.com','$2a$10$I8oAWioroVYct5FM4GkjQOXu3xG/V5d7Lk1Z0rVMJ6c3FRnA/Hvxq');
 Insert into USUARIOS (ID_ROL,NOMBRE,EMAIL,CONTRASENIA) values ('USER','Margarita','margarita@mail.com','$2a$10$JfSRkduFgLGfcBvt93pbDOParSUtCujMdpocUb8DNgNs9OI2sryZi');
 Insert into USUARIOS (ID_ROL,NOMBRE,EMAIL,CONTRASENIA) values ('USER','EJEMPLO 2','ejemplo@mail.com','$2a$10$g7fqoHEEL/FJCvYyAWCQiOscvX3xMnXHEyvUrwmGqsBk96YdhnElW');
+commit;
+
+
+
+------------------------ 
+--- CREACION DE BASE DE DATOS CON CREACION DDL DE HIBERNATE Y SIN IDS FIJOS.
+
+-- 1. PATROCINADOR (6 registros)
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('BACHOCO','https://bachoco.com/');
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('FUD','https://fud.com.mx/');
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('MAZECA','https://www.mazeca.com.mx/');
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('LA SIERRA','https://lasierra.com.mx/');
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('KNORR','https://www.knorr.com/es/home.html');
+Insert into PATROCINADOR (NOMBRE,ENLACE) values ('MAGGI','https://www.recetasnestle.com.mx/marcas/maggi');
+
+-- 2. PETICION_IA (9 registros)
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('ENT','Sofreír la cebolla y el ajo picados. Añadir el tomate triturado y cocinar por 10 minutos.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Colocar en un sarten a fuego lento los chiles, tomates , un cuarto de una cebolla y el diente de ajo');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Formar las tortillas: Divide la masa en bolitas del buen tamaño. ');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Con una prensa para tortillas (preferentemente), aplánalas hasta formar discos de unos 12 cm de diámetro.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Coloca el queso y el relleno en el centro de la tortilla.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Puedes acompañar con salsa roja o verde a tu gusto.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('DEN','Limpia y corta los nopales en tiras o cuadros.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Corta el bistec en trozos pequeños y sazona con sal. En un sartén grande con aceite caliente, fríe la carne hasta que esté bien dorada.');
+Insert into PETICION_IA (ESTATUS,DESCRIPCION) values ('PEN','Corte las papas en cuadritos y luego se agregan con el Knorr Suiza. Mezcle bien y cocine unos minutos');
+
+commit;
+
+----
+--- 2do script
+
+-- 1. INGREDIENTES (40 registros - sin ID_INGREDIENTE)
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Pechuga de Pollo',120,'kg',1);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Tomate Saladet',28,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Cebolla Blanca',8,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Arroz Blanco',28,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Aceite de Oliva',6,'cucharada',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Sal',12,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Pimienta Negra',0.15,'100g',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Ajo',1.5,'diente',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Huevo',3.5,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Leche',25,'litro',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Harina de Trigo',22,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Azúcar',28,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Mantequilla',12,'100g',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Papa',20,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Zanahoria',18,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Limón',5,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Queso Mozzarella',25,'100g',2);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Jamón',15,'100g',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Pan de Molde',40,'paquete',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Carne Molida de Res',150,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Pimiento Verde',12,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Champiñones',8,'100g',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Vainilla',3,'cucharadita',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Harina de Maíz Nixtamalizada',20,'kg',3);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Agua',0.5,'litro',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Lechuga',15,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Frijoles Refritos',32,'kg',4);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Epazote',5,'rama',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Chile',2,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Cilantro',8,'ramo',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Mole',280,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Queso Oaxaca',28,'100g',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Tortilla',20,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Crema',45,'100 ml',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Tomate Verde',32,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Poro',25,'pza',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Bistec',160,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Nopales',25,'kg',null);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Knorr Suiza',2,'cubito',5);
+Insert into INGREDIENTES (NOMBRE,COSTO_UNITARIO,MAGNITUD,ID_PATROCINADOR) values ('Jugo Maggi',35,'botella 100ml',6);
+
+-- 2. PASOS (39 registros - sin ID_PASO)
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (1,1,'Cortar el pollo en cubos y sazonar con sal y pimienta.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (1,2,'Sofreír la cebolla y el ajo picados. Añadir el tomate triturado y cocinar por 10 minutos.',1);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (1,3,'Agregar el pollo a la salsa y cocinar a fuego lento hasta que esté bien cocido.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (2,1,'Lavar el arroz hasta que el agua salga clara.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (2,2,'En una olla, calentar el aceite y sofreír el arroz por 2 minutos.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (2,3,'Añadir el doble de agua que de arroz, sal al gusto, y llevar a ebullición. Bajar el fuego, tapar y cocinar por 15 minutos.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (2,4,'Finalmente DISFRUTE!',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (4,1,'Sazonar la pechuga de pollo con sal y pimienta por ambos lados.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (4,2,'Calentar una plancha o sartén a fuego medio-alto con un poco de aceite.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (4,3,'Cocinar la pechuga por 4-5 minutos por cada lado, hasta que esté dorada y cocida por dentro.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (6,1,'Colocar en un sarten a fuego lento los chiles, tomates , un cuarto de una cebolla y el diente de ajo',2);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (6,2,'Una vez asados colocar todos los ingredientes en la licuadora  con una pizca de sal y licuar hasta que no luzca espeso',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (6,3,'Vaciar todo en un recipiente a parte para servir',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,1,'Preparar la masa: Mezcla la harina de maíz con el agua tibia y una pizca de sal hasta obtener una masa suave y moldeable.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,2,'Amasa hasta que quede suave y manejable.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,3,'Formar las tortillas: Divide la masa en bolitas del buen tamaño. ',3);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,4,'Con una prensa para tortillas (preferentemente), aplánalas hasta formar discos de unos 12 cm de diámetro.',4);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,5,'Prepara el sazonado con la carne molida para las quesadillas.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,6,'Coloca el queso y el relleno en el centro de la tortilla.',5);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,7,'Dobla la tortilla a la mitad, puedes sellar las orillas con los dedos para que no se salga el relleno.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,8,'En un comal o sartén a fuego medio coloca las quesadillas y cocínalas 2–3 minutos por lado, hasta que la masa esté cocida y ligeramente dorada.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (5,9,'Puedes acompañar con salsa roja o verde a tu gusto.',6);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (7,1,'Limpia y corta los nopales en tiras o cuadros.',7);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (7,2,'Cuece los nopales en una olla con un poco de agua, sal y un trozo de cebolla hasta que cambien de color y la baba se consuma (aprox. 15-20 min). Escúrrelos y reserva.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (7,3,'Corta el bistec en trozos pequeños y sazona con sal. En un sartén grande con aceite caliente, fríe la carne hasta que esté bien dorada.',8);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (7,4,'Coloca en es mismo sartén la cebolla picada en tiras junto con unas gotas de salsa maggi y cocine hasta que este transparente, agregue el diente de ajo picado',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (7,5,'Filtre el agua de los nopales y sirvalos con el bistec cuando este llegue a su punto de cocción',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (8,1,'Dele forma de totopos a las tortillas, procure que tengan buen tamaño.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,1,'Preparar la masa: Mezcla la harina de maíz con el agua tibia y una pizca de sal hasta obtener una masa suave y moldeable.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,2,'Formar los sopes: Divide la masa en bolitas y aplánalas para formar tortillas gruesas. Cocina en un comal caliente hasta que estén firmes.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,3,'Con los dedos, pellizca las orillas de cada tortilla para formar un borde que contenga los rellenos.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,4,'Freír: Calienta el aceite en una sartén y fríe los sopes hasta que estén dorados y crujientes.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,5,'Arma los sopes: Unta una capa de frijoles refritos sobre cada sope, agrega carne, lechuga, cebolla, queso fresco y crema, procura no excederte con las cantidades.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (9,6,'Disfruta: Puedes acompañar con algo de salsa roja o verde al gusto.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (10,1,' Sofría el poro rebanado en una olla con aceite hasta que esté tierno (unos 5-8 min).',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (10,2,'Corte las papas en cuadritos y luego se agregan con el Knorr Suiza. Mezcle bien y cocine unos minutos',9);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (10,3,'Añada el agua o caldo, tape y cocine a fuego medio-alto por 10-15 minutos o hasta que la papa esté suave.',null);
+Insert into PASOS (ID_RECETA,INDICE_PASO,NOTAS,ID_PET_IA) values (10,4,' Si desea una textura más espesa, puede machacar algunas papas o licuar una parte de la sopa para despues servir',null);
+
+commit;
+
+
+-----
+--- Script 3
+
+-- DETALLES (50 registros - sin ID_DETALLE)
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (1,1,0.5,60);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (1,2,0.3,8.4);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (1,3,0.5,0.8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (1,8,1,0.07500000000000001);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (2,4,0.5,7);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (2,5,1,0.12);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (2,6,0.1,0.12);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (3,2,0.5,5.6000000000000005);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (3,3,1,0.8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (3,5,2,0.18);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (4,1,0.2,24);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (4,6,0.1,0.12);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (4,7,0.1,0.00075);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (6,8,1,1.5);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (6,29,2,6);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (6,35,1,168);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (6,3,0.2,1.6);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (6,6,0.1,0);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (5,24,0.4,8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (5,32,0.4,11.200000000000001);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (5,5,10,60);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (5,20,0.4,60);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (5,25,0.3,0.15);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,37,0.5,80);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,38,0.8,20);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,3,1,8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,40,0.1,3.5);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,8,1,1.5);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (7,6,0.1,1.2000000000000002);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,25,0.3,0.15);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,33,1,20);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,2,0.5,14);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,3,1.1,8.8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,5,10,60);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (8,8,2,3);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,24,0.4,8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,25,0.3,0.15);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,5,4,24);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,27,0.4,12.8);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,20,0.4,60);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,17,2,50);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,34,0.3,13.5);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,26,0.3,4.5);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,3,0.5,4);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (9,6,0.1,1.2000000000000002);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (10,36,3,75);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (10,14,1,20);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (10,39,2,4);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (10,25,1.5,0.75);
+Insert into DETALLES (ID_RECETA,ID_INGREDIENTE,CANTIDAD,COSTO) values (10,5,1,6);
+
+commit;
+
+
+--- CONTRASENIA eduardo:  $2a$10$I8oAWioroVYct5FM4GkjQOXu3xG/V5d7Lk1Z0rVMJ6c3FRnA/Hvxq
+--- CONTRASENIA 123: $2a$10$kagn8KDMyZSjxETMNRUHxuddHeLjl7AQUISF4GlZn3KNE4rpeLL2C
+
+UPDATE usuarios SET CONTRASENIA = '$2a$10$kagn8KDMyZSjxETMNRUHxuddHeLjl7AQUISF4GlZn3KNE4rpeLL2C';
 commit;
